@@ -3,7 +3,7 @@
 ##################################################
 
 Para hacer uso de la biblioteca del robot, se debe
-abrir la carpeta de bibPic, bibArduino, bibEsp32
+abrir la carpeta de Pic, Arduino, Esp32
 dependiendo de si se quiere programar un robot
 PI-CA-BYTE con un microcontrolador PIC, Arduino
 o ESP32.
@@ -12,10 +12,10 @@ o ESP32.
 		ENSAMBLADOR|PIC
 ###################################################
 
-Para PIC, dentro de la carpeta bibPic se encunetran
+Para PIC, dentro de la carpeta Pic se encunetran
 2 carpetas más:
 
-	bibPic
+	   Pic
 	    |_ pic-as
 	    |_ xc8
 
@@ -62,10 +62,10 @@ PiCaByte.inc:
 		LENGUAJE C | PIC
 ###################################################
 
-Para PIC, dentro de la carpeta bibPic se encunetran
+Para PIC, dentro de la carpeta Pic se encunetran
 2 carpetas más:
 
-	bibPic
+	   Pic
 	    |_ pic-as
 	    |_ xc8
 
@@ -112,10 +112,10 @@ PiCaByte.inc:
 	     LENGUAJE C++ | Arduino
 ###################################################
 
-Para Arduino, dentro de la carpeta bibArduino se 
+Para Arduino, dentro de la carpeta Arduino se 
 encunetran 2 archivos
 
-	bibArduino
+	Arduino
 	    |_ PiCaByte.h
 	    |_ PiCaByte.cpp
 
@@ -143,10 +143,10 @@ debe escribir:
 	  LENGUAJE C++|ESP32|ArduinoIDE
 ###################################################
 
-Para esp32, dentro de la carpeta bibEsp32 se 
+Para esp32, dentro de la carpeta Esp32 se 
 encunetran 2 archivos
 
-	bibArduino
+	Esp32
 	    |_ PiCaByte.h
 	    |_ PiCaByte.cpp
 
